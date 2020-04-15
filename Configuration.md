@@ -1,0 +1,1 @@
+[Server Options](https://github.com/Mantaro/MantaroBot/wiki/Configuration#server-options)
