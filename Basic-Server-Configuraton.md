@@ -1,0 +1,1 @@
+These include some basic configuration you can do like setting a custom Prefix
